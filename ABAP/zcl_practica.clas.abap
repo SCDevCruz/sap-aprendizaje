@@ -15,6 +15,6 @@ CLASS zcl_practica IMPLEMENTATION.
       out->write( 'Stock bajo: generar pedido' ).
     ELSE.
       out->write( 'Stock suficiente' ).
-    ENDIF
+    ENDIF.
   ENDMETHOD.
 ENDCLASS.

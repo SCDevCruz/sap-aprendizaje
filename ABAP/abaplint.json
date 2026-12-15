@@ -1,7 +1,16 @@
 {
-  "global": { "files": "/**/*.*" },
+  "global": {
+    "files": "/**/*.*"
+  },
+  "dependencies": [
+    {
+      "url": "https://github.com/abaplint/deps",
+      "folder": "/deps",
+      "files": "/src/**/*.*"
+    }
+  ],
   "syntax": {
-    "version": "Cloud",
+    "version": "v758",
     "errorNamespace": "^(Z|Y|LCL_|TY_|LIF_)"
   },
   "rules": {
